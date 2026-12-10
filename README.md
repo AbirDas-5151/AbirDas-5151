@@ -27,4 +27,4 @@ I work on AI for robots: perception, computer vision and learning from little da
 Python · C++ · PyTorch · OpenCV · ROS 2 · Gazebo · YOLO · PX4 · NVIDIA Jetson · Linux · Git
 
 ## 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/abirdas-ai) · [Google Scholar](https://scholar.google.com/citations?user=MlEmmggAAAAJ) · [Website](https://abirdas-5151.github.io/Resume/) · addyabir111@gmail.com
+[LinkedIn](https://www.linkedin.com/in/abirdas-ai) · [Google Scholar](https://scholar.google.com/citations?user=MlEmmggAAAAJ) · [Website](https://abirdas.com) · hello@abirdas.com
